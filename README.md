@@ -1,7 +1,7 @@
 # SDD-консультант: отчёт по домашнему заданию
 
 **Тема:** командный ИИ-ассистент для работы по методологии SDD (Spec-Driven Development)
-**Платформа задания:** Yandex AI Studio, Agent Atelier → Текстовые агенты
+**Среда выполнения:** DSH (DeepSeek Harness)
 **Автор:** Fox
 **Дата:** 2026-12-04
 **Репозиторий:** https://github.com/FoxfireDSH/sdd-consultant-a7f3k9
